@@ -39,6 +39,10 @@ export const metadata: Metadata = {
     title: TITLE,
     description: DESCRIPTION,
   },
+  // 애드센스 사이트 소유권 확인 (moo-ro.com 심사). 광고 스크립트는 승인 후 광고를 실제로 넣을 때 추가한다.
+  other: {
+    "google-adsense-account": "ca-pub-2018630083097143",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
