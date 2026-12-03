@@ -322,6 +322,9 @@ def probe_text(url: str) -> None:
     print(f"\n===== [페이지 글자] {url}")
     resp = requests.get(url, headers=HEADERS, timeout=20)
     print(f"  status {resp.status_code} | bytes {len(resp.content)}")
+    for hop in resp.history:  # 리다이렉트 경로 (도메인 연결 확인용)
+        print(f"  ↳ {hop.status_code} {hop.url} → {hop.headers.get('location')}")
+    print(f"  최종 주소: {resp.url}")
     soup = BeautifulSoup(resp.text, "html.parser")
     for tag in soup(["script", "style", "noscript"]):
         tag.decompose()
