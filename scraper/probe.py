@@ -17,7 +17,7 @@ from urllib.parse import urljoin, urlparse
 import requests
 from bs4 import BeautifulSoup
 
-HEADERS = {"User-Agent": "Mozilla/5.0 (BleachBot/1.0; +https://bleach.app)"}
+HEADERS = {"User-Agent": "Mozilla/5.0 (BleachBot/1.0; +https://bleach.moo-ro.com)"}
 
 
 def card_candidates(soup: BeautifulSoup, base: str) -> None:

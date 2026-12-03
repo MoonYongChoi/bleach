@@ -25,7 +25,7 @@ from connectors.base import Connector, RawCampaign, split_title_brackets
 
 BASE_URL = "https://dinnerqueen.net"
 LIST_URL = f"{BASE_URL}/taste"
-HEADERS = {"User-Agent": "Mozilla/5.0 (BleachBot/1.0; +https://bleach.app)"}
+HEADERS = {"User-Agent": "Mozilla/5.0 (BleachBot/1.0; +https://bleach.moo-ro.com)"}
 
 DAYS_LEFT_RE = re.compile(r"(\d+)\s*일\s*(?:남음|남았)")
 DDAY_RE = re.compile(r"D\s*-\s*(\d+)", re.I)

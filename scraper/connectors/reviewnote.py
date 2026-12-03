@@ -27,7 +27,7 @@ from connectors.base import Connector, RawCampaign
 
 LIST_URL = "https://www.reviewnote.co.kr/campaigns"
 DETAIL_URL = "https://www.reviewnote.co.kr/campaigns/{id}"
-HEADERS = {"User-Agent": "Mozilla/5.0 (BleachBot/1.0; +https://bleach.app)"}
+HEADERS = {"User-Agent": "Mozilla/5.0 (BleachBot/1.0; +https://bleach.moo-ro.com)"}
 
 IMAGE_CDN = "https://img.reviewnote.cloud/cdn-cgi/image/width=640,quality=60,format=auto,fit=scale-down/"
 FIREBASE_IMAGE_URL = (

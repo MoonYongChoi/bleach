@@ -30,7 +30,7 @@ from normalize import today_kst
 
 BASE_URL = "https://pavlovu.com"
 LIST_URL = f"{BASE_URL}/review_campaign_list.php"
-HEADERS = {"User-Agent": "Mozilla/5.0 (BleachBot/1.0; +https://bleach.app)"}
+HEADERS = {"User-Agent": "Mozilla/5.0 (BleachBot/1.0; +https://bleach.moo-ro.com)"}
 
 
 # "신청기간 10.28(화) ~ 11.03(월)", "신청기간 : 2026.10.28 ~ 2026.11.03", "신청기간 10.28 ~ 11.03"

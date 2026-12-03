@@ -34,7 +34,7 @@ from regions import resolve_region
 BASE_URL = "https://www.seoulouba.co.kr"
 LIST_URL = f"{BASE_URL}/campaign/"
 AJAX_URL = f"{BASE_URL}/campaign/ajax/list.ajax.php"
-HEADERS = {"User-Agent": "Mozilla/5.0 (BleachBot/1.0; +https://bleach.app)"}
+HEADERS = {"User-Agent": "Mozilla/5.0 (BleachBot/1.0; +https://bleach.moo-ro.com)"}
 
 TOP_CATEGORIES = {"377": "방문형", "383": "배송형", "448": "기자단"}
 # 세부 카테고리 (사이트 분류 이름 그대로 category_raw로; "기타"는 분류 정보가 없어 키워드 추정에 맡긴다)

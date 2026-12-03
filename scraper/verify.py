@@ -27,7 +27,7 @@ from bs4 import BeautifulSoup
 from connectors import BY_KEY, BY_LABEL, DEFAULT_REGISTRY
 from normalize import today_kst
 
-HEADERS = {"User-Agent": "Mozilla/5.0 (BleachBot/1.0; +https://bleach.app)"}
+HEADERS = {"User-Agent": "Mozilla/5.0 (BleachBot/1.0; +https://bleach.moo-ro.com)"}
 
 # 판정 값: ok / mismatch / missing(페이지에서 못 찾음) / skip(DB에 값이 없어 검사 안 함) / changed(값이 바뀜 — 실시간 변동)
 FIELDS = ["page", "open", "title", "deadline", "recruit", "applicant", "region", "channel", "image"]

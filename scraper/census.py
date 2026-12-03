@@ -26,7 +26,7 @@ from verify import fetch_static, fetch_with_browser, sample_rows, uses_browser
 def fetch_static_lines(url: str) -> tuple[str | None, str | None, int | None]:
     """verify.fetch_static은 글자를 한 줄로 합친다 — 라벨을 보려고 줄바꿈을 살려서 읽는다."""
     try:
-        resp = requests.get(url, headers={"User-Agent": "Mozilla/5.0 (BleachBot/1.0; +https://bleach.app)"}, timeout=15)
+        resp = requests.get(url, headers={"User-Agent": "Mozilla/5.0 (BleachBot/1.0; +https://bleach.moo-ro.com)"}, timeout=15)
     except requests.RequestException:
         return None, None, None
     soup = BeautifulSoup(resp.text, "html.parser")
