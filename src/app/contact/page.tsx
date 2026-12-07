@@ -6,6 +6,7 @@ import { CONTACT_EMAIL } from "@/lib/site";
 export const metadata: Metadata = {
   title: "문의 — bleach",
   description: "bleach 운영자에게 문의하는 방법",
+  alternates: { canonical: "/contact" },
 };
 
 export default function ContactPage() {

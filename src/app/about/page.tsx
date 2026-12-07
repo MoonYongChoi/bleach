@@ -6,6 +6,7 @@ import { PLATFORMS } from "@/lib/campaigns";
 export const metadata: Metadata = {
   title: "서비스 소개 — bleach",
   description: "여러 체험단 사이트의 모집 정보를 한곳에서 비교하는 bleach 소개",
+  alternates: { canonical: "/about" },
 };
 
 export default function AboutPage() {
