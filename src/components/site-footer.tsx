@@ -1,12 +1,14 @@
 import Link from "next/link";
 
 const LINKS = [
+  { href: "/guide", label: "체험단 가이드" },
+  { href: "/platforms", label: "사이트 비교" },
   { href: "/about", label: "서비스 소개" },
   { href: "/privacy", label: "개인정보처리방침" },
   { href: "/contact", label: "문의" },
 ];
 
-/** 모든 페이지 맨 아래: 소개·개인정보처리방침·문의 링크 */
+/** 모든 페이지 맨 아래: 가이드·사이트 비교·소개·개인정보처리방침·문의 링크 */
 export function SiteFooter() {
   return (
     <footer className="mt-auto border-t border-border px-4 py-6 text-xs text-muted-foreground">
