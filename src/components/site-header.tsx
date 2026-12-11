@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { SearchIcon, XIcon } from "lucide-react";
+import { BookOpenIcon, SearchIcon, XIcon } from "lucide-react";
 import { Input } from "@/components/ui/input";
 
 /** 로고의 푸른 물방울은 "빨래 푸르름" — 흰 빨래를 더 희게 보이게 하는 한 방울에서 따왔다 */
@@ -83,6 +83,14 @@ export function SiteHeader({
           </button>
         )}
       </form>
+      <Link
+        href="/guide"
+        aria-label="체험단 가이드"
+        className="-mr-1 flex shrink-0 flex-col items-center gap-0.5 rounded-lg px-1.5 py-1 text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+      >
+        <BookOpenIcon className="size-5" aria-hidden />
+        <span className="text-[10px] font-medium leading-none">가이드</span>
+      </Link>
     </header>
   );
 }

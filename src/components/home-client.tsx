@@ -29,6 +29,10 @@ import { toQuery } from "@/lib/filter-state";
 import { track } from "@/lib/track";
 import { filterSummary } from "@/lib/filter-summary";
 import { SiteFooter } from "@/components/site-footer";
+import { GuideTip } from "@/components/guide-tip";
+
+/** 가이드 안내 칸을 넣을 위치 (이 번째 체험단 다음) */
+const GUIDE_TIP_AFTER = 5;
 
 /** 서버가 미리 그려 둔 기본 조건(마감임박순·조건 없음)의 첫 화면 데이터. 서버에서 못 가져오면 null이고 브라우저가 불러온다. */
 export interface InitialData {
@@ -275,6 +279,8 @@ export function HomeClient({ initial }: { initial: InitialData | null }) {
               />,
               // 광고는 캠페인이 있는 목록 안에만 (로딩·오류·결과 없음 화면에는 넣지 않는다)
               ...(adAfter(i) ? [<CoupangSlot key={`ad-${i}`} />] : []),
+              // 가이드 안내는 첫 화면 목록에 한 번만 (광고 칸과 겹치지 않는 자리)
+              ...(i === GUIDE_TIP_AFTER ? [<GuideTip key="guide-tip" />] : []),
             ])}
             {loadingMore && [0, 1].map((i) => <CampaignCardSkeleton key={`more-${i}`} />)}
           </ul>
