@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { BackButton } from "@/components/back-button";
 import { Suspense } from "react";
+import { LogTabs } from "@/components/admin/admin-nav";
 import { hasServiceKey, LOG_EVENTS, logQueryString, parseLogQuery, queryLogs, type LogQuery, type LogRow } from "@/lib/admin-logs";
 import { cn } from "cn";
 
@@ -48,18 +48,8 @@ function kst(iso: string): string {
 export default function RawLogsPage({ searchParams }: PageProps<"/admin/logs">) {
   return (
     <div className="mx-auto w-full max-w-6xl flex-1 bg-card px-4 py-6 sm:px-6">
-      <BackButton href="/admin" label="수집 현황" className="-ml-2 mb-2" />
-      <div className="flex items-baseline justify-between gap-3">
-        <h1 className="text-xl font-bold tracking-tight text-foreground">원본 기록</h1>
-        <span className="flex gap-3 text-sm">
-          <Link href="/admin/logs/summary" className="text-primary hover:underline">
-            요약 →
-          </Link>
-          <Link href="/admin" className="text-primary hover:underline">
-            수집 현황 →
-          </Link>
-        </span>
-      </div>
+      <h1 className="text-xl font-bold tracking-tight text-foreground">이용 기록</h1>
+      <LogTabs />
       <p className="mt-1 text-xs text-muted-foreground">
         시각은 한국 시간. 기록은 90일 보관. 탭 값을 누르면 그 탭의 기록만 봅니다.
       </p>

@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import { BackButton } from "@/components/back-button";
 import { Suspense } from "react";
+import { LogTabs } from "@/components/admin/admin-nav";
 import { connection } from "next/server";
 import { supabase } from "@/lib/supabase";
 import { cn } from "cn";
@@ -41,18 +40,8 @@ function kst(iso: string): string {
 export default function LogsPage() {
   return (
     <div className="mx-auto w-full max-w-3xl flex-1 bg-card px-4 py-6 sm:px-6">
-      <BackButton href="/admin/logs" label="원본 기록" className="-ml-2 mb-2" />
-      <div className="flex items-baseline justify-between gap-3">
-        <h1 className="text-xl font-bold tracking-tight text-foreground">이용 기록 요약</h1>
-        <span className="flex gap-3 text-sm">
-          <Link href="/admin/logs" className="text-primary hover:underline">
-            원본 기록 →
-          </Link>
-          <Link href="/admin" className="text-primary hover:underline">
-            수집 현황 →
-          </Link>
-        </span>
-      </div>
+      <h1 className="text-xl font-bold tracking-tight text-foreground">이용 기록</h1>
+      <LogTabs />
       <p className="mt-1 text-xs text-muted-foreground">
         방문자 = 브라우저 탭 수(로그인·쿠키 없이 탭마다 새 값). 시각은 한국 시간, 기록은 90일 보관.
       </p>

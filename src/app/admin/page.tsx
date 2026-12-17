@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { BackButton } from "@/components/back-button";
 import { Suspense } from "react";
 import { connection } from "next/server";
 import { supabase } from "@/lib/supabase";
@@ -59,18 +58,7 @@ function seconds(from: string, to: string): string {
 export default function AdminPage({ searchParams }: PageProps<"/admin">) {
   return (
     <div className="mx-auto w-full max-w-3xl flex-1 bg-card px-4 py-6 sm:px-6">
-      <BackButton href="/" label="체험단 목록" className="-ml-2 mb-2" />
-      <div className="flex items-baseline justify-between gap-3">
-        <h1 className="text-xl font-bold tracking-tight text-foreground">수집 현황</h1>
-        <span className="flex gap-3 text-sm">
-          <Link href="/admin/requests" className="text-primary hover:underline">
-            사이트 요청 →
-          </Link>
-          <Link href="/admin/logs" className="text-primary hover:underline">
-            이용 기록 →
-          </Link>
-        </span>
-      </div>
+      <h1 className="text-xl font-bold tracking-tight text-foreground">수집 현황</h1>
       <p className="mt-1 text-xs text-muted-foreground">모든 시각은 한국 시간(KST)입니다.</p>
       <Suspense fallback={<p className="mt-8 text-sm text-muted-foreground">불러오는 중…</p>}>
         <AdminData searchParams={searchParams} />
