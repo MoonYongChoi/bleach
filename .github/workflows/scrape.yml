@@ -1,9 +1,8 @@
 name: Scrape campaigns
 
+# 매시 17분에 Supabase pg_cron(dispatch_scrape, supabase/migrations/20261217_hourly_scrape_dispatch.sql)이
+# workflow_dispatch로 시작시킨다. GitHub 자체 schedule은 하루 몇 번만 실행돼서 쓰지 않는다.
 on:
-  schedule:
-    # 매시 17분 (정각은 GitHub 예약 실행이 몰려 늦어지기 쉽다). cron은 UTC 기준이지만 매시라 차이 없음.
-    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       only:
