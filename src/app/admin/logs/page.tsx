@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { BackButton } from "@/components/back-button";
 import { Suspense } from "react";
 import { hasServiceKey, LOG_EVENTS, logQueryString, parseLogQuery, queryLogs, type LogQuery, type LogRow } from "@/lib/admin-logs";
 import { cn } from "cn";
@@ -47,6 +48,7 @@ function kst(iso: string): string {
 export default function RawLogsPage({ searchParams }: PageProps<"/admin/logs">) {
   return (
     <div className="mx-auto w-full max-w-6xl flex-1 bg-card px-4 py-6 sm:px-6">
+      <BackButton href="/admin" label="수집 현황" className="-ml-2 mb-2" />
       <div className="flex items-baseline justify-between gap-3">
         <h1 className="text-xl font-bold tracking-tight text-foreground">원본 기록</h1>
         <span className="flex gap-3 text-sm">

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { BackButton } from "@/components/back-button";
 import { Suspense } from "react";
 import { connection } from "next/server";
 import {
@@ -42,6 +43,7 @@ function kst(iso: string): string {
 export default function RequestsPage({ searchParams }: PageProps<"/admin/requests">) {
   return (
     <div className="mx-auto w-full max-w-4xl flex-1 bg-card px-4 py-6 sm:px-6">
+      <BackButton href="/admin" label="수집 현황" className="-ml-2 mb-2" />
       <div className="flex items-baseline justify-between gap-3">
         <h1 className="text-xl font-bold tracking-tight text-foreground">사이트 추가 요청</h1>
         <Link href="/admin" className="text-sm text-primary hover:underline">

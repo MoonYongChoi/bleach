@@ -1,5 +1,4 @@
-import Link from "next/link";
-import { ChevronLeftIcon } from "lucide-react";
+import { BackButton } from "@/components/back-button";
 import { SiteFooter } from "@/components/site-footer";
 
 /** 소개·가이드·플랫폼·개인정보처리방침·문의 같은 글 페이지의 공통 틀 */
@@ -18,13 +17,7 @@ export function InfoPage({
   return (
     <div className="mx-auto flex min-h-screen w-full max-w-md flex-1 flex-col bg-card sm:shadow-[0_0_0_1px_var(--border)]">
       <header className="flex items-center gap-1 border-b border-border px-2 py-3">
-        <Link
-          href={back.href}
-          className="flex items-center gap-0.5 rounded-lg px-2 py-1.5 text-sm text-muted-foreground hover:bg-muted hover:text-foreground"
-        >
-          <ChevronLeftIcon className="size-4" />
-          {back.label}
-        </Link>
+        <BackButton href={back.href} label={back.label} />
       </header>
       <main className="flex-1 px-5 py-6">
         <h1 className="text-xl font-bold tracking-tight text-foreground">{title}</h1>

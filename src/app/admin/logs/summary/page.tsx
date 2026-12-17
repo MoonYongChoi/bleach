@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { BackButton } from "@/components/back-button";
 import { Suspense } from "react";
 import { connection } from "next/server";
 import { supabase } from "@/lib/supabase";
@@ -40,6 +41,7 @@ function kst(iso: string): string {
 export default function LogsPage() {
   return (
     <div className="mx-auto w-full max-w-3xl flex-1 bg-card px-4 py-6 sm:px-6">
+      <BackButton href="/admin/logs" label="원본 기록" className="-ml-2 mb-2" />
       <div className="flex items-baseline justify-between gap-3">
         <h1 className="text-xl font-bold tracking-tight text-foreground">이용 기록 요약</h1>
         <span className="flex gap-3 text-sm">
